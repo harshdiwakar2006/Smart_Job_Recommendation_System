@@ -1,7 +1,5 @@
 # Smart_Job_Recommendation_System
 
-# Smart Job Recommendation System
-
 A full-stack web application that matches candidates with relevant job opportunities, provides AI-assisted workflow capabilities, and supports resume building/management. Deployed on Vercel and structured around modular Django apps.
 
 **Live Demo:** [smart-job-recommendation-system-sage.vercel.app](https://smart-job-recommendation-system-sage.vercel.app/)
